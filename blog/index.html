@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | NaKaApartments</title>
+  <meta name="description" content="Affitti brevi a Milano spiegati ai proprietari: fisco, commissioni delle piattaforme, prezzi e gestione.">
+  <link rel="canonical" href="https://nakapartments.com/blog">
+  <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="192x192" href="../images/favicon-192.png">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-56DLEYNNYP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-56DLEYNNYP');
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Playfair Display', 'serif'],
+            sans: ['Montserrat', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              green: '#b5c662', olive: '#4a5a3d', tan: '#c4a77d',
+              dark: '#1a1a1a', gray: '#f5f5f5', taupe: '#e8e4df', text: '#666666',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .mobile-menu { transform: translateX(100%); transition: transform 0.3s ease; }
+    .mobile-menu.open { transform: translateX(0); }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "@id": "https://nakapartments.com/blog#blog",
+  "name": "Il blog di NaKaApartments",
+  "description": "Affitti brevi a Milano spiegati ai proprietari: fisco, piattaforme, prezzi e gestione.",
+  "url": "https://nakapartments.com/blog",
+  "inLanguage": "it-IT",
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://nakapartments.com/#azienda",
+    "name": "NaKaApartments"
+  }
+}
+  </script>
+</head>
+<body class="font-sans bg-white text-brand-text">
+
+  <header class="bg-white py-6 border-b border-gray-100">
+    <div class="max-w-5xl mx-auto px-6 flex items-center justify-between">
+      <a href="../index.html"><img src="../images/logo.png" alt="NaKaApartments" class="h-10"></a>
+      <button onclick="toggleMenu()" class="p-2" aria-label="Apri il menu">
+        <svg class="w-8 h-8 text-brand-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="mobileMenu" class="mobile-menu fixed top-0 right-0 w-80 h-full bg-white shadow-xl z-50 p-8">
+    <button onclick="toggleMenu()" class="absolute top-6 right-6" aria-label="Chiudi il menu">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+      </svg>
+    </button>
+    <nav class="mt-16 space-y-6">
+      <a href="../index.html" class="block text-lg text-brand-dark hover:text-brand-tan">Home</a>
+      <a href="../affitti-brevi-milano.html?r=proprietario" class="block text-lg text-brand-dark hover:text-brand-tan">Proprietari</a>
+      <a href="../travelers.html" class="block text-lg text-brand-dark hover:text-brand-tan">Viaggiatori</a>
+      <a href="../about.html" class="block text-lg text-brand-dark hover:text-brand-tan">Chi Siamo</a>
+      <a href="index.html" class="block text-lg text-brand-olive hover:text-brand-tan">Blog</a>
+      <a href="../index.html#contact" class="block text-lg text-brand-dark hover:text-brand-tan">Contatti</a>
+    </nav>
+  </div>
+  <div id="menuOverlay" class="fixed inset-0 bg-black/30 z-40 hidden" onclick="toggleMenu()"></div>
+
+  <section class="py-14 px-6 bg-brand-gray">
+    <div class="max-w-3xl mx-auto">
+      <p class="text-xs tracking-widest uppercase text-brand-text mb-4">Il blog</p>
+      <h1 class="font-display text-4xl md:text-5xl text-brand-dark leading-tight mb-5">Affitti brevi, spiegati bene</h1>
+      <p class="text-lg text-brand-text leading-relaxed max-w-2xl">
+        Quello che i proprietari ci chiedono davvero: come funzionano le tutele delle
+        piattaforme, come si decide un prezzo, cosa cambia con le nuove commissioni, quanto
+        costa farsi gestire l&rsquo;appartamento. Senza scorciatoie e senza numeri inventati.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-10 px-6">
+    <div class="max-w-3xl mx-auto">
+      <article class="py-8 border-b border-gray-200">
+        <a href="coperture-danni-ospite.html" class="block group"><p class="text-xs tracking-widest uppercase text-brand-text mb-3">Tutele e assicurazioni</p>
+        <h2 class="font-display text-2xl md:text-3xl text-brand-dark leading-snug mb-3">Chi paga se un ospite danneggia il tuo appartamento?</h2>
+        <p class="text-brand-text leading-relaxed mb-4 max-w-2xl">Airbnb e Booking gestiscono i danni in modo diverso. Cosa cambia per te, perch&eacute; gestiamo il deposito cauzionale direttamente e cosa resta fuori da entrambe.</p>
+        <span class="text-brand-olive font-medium">Leggi l&rsquo;articolo &rarr;</span></a>
+      </article>
+      <article class="py-8 border-b border-gray-200">
+        <a href="airbnb-commissioni-ottobre-2026.html" class="block group"><p class="text-xs tracking-widest uppercase text-brand-text mb-3">Commissioni e fisco</p>
+        <h2 class="font-display text-2xl md:text-3xl text-brand-dark leading-snug mb-3">Airbnb cambia le commissioni dal 13 ottobre: cosa succede davvero a un host privato in Italia</h2>
+        <p class="text-brand-text leading-relaxed mb-4 max-w-2xl">La commissione passa al 15,5% a carico dell&rsquo;host. Sulla carta &egrave; a somma zero; per un host privato italiano costa il 5,4% dei ricavi, tra IVA e imponibile.</p>
+        <span class="text-brand-olive font-medium">Leggi l&rsquo;articolo &rarr;</span></a>
+      </article>
+      <article class="py-8 border-b border-gray-200">
+        <a href="vantaggi-property-manager.html" class="block group"><p class="text-xs tracking-widest uppercase text-brand-text mb-3">Gestione</p>
+        <h2 class="font-display text-2xl md:text-3xl text-brand-dark leading-snug mb-3">Cosa ti d&agrave; davvero un property manager (e cosa ti costa)</h2>
+        <p class="text-brand-text leading-relaxed mb-4 max-w-2xl">Vendere al massimo che il mercato paga, prenotazioni dirette senza commissioni, burocrazia e manutenzioni che non ti riguardano pi&ugrave;. E s&igrave;, un costo.</p>
+        <span class="text-brand-olive font-medium">Leggi l&rsquo;articolo &rarr;</span></a>
+      </article>
+      <article class="py-8 border-b border-gray-200">
+        <a href="qual-e-la-vostra-percentuale.html" class="block group"><p class="text-xs tracking-widest uppercase text-brand-text mb-3">Come lavoriamo</p>
+        <h2 class="font-display text-2xl md:text-3xl text-brand-dark leading-snug mb-3">&ldquo;Qual &egrave; la vostra percentuale?&rdquo; &mdash; perch&eacute; da sola non dice niente</h2>
+        <p class="text-brand-text leading-relaxed mb-4 max-w-2xl">Una percentuale bassa su ricavi bassi vale meno di una alta su ricavi alti. Le quattro domande da fare a qualsiasi gestore prima di scegliere.</p>
+        <span class="text-brand-olive font-medium">Leggi l&rsquo;articolo &rarr;</span></a>
+      </article>
+    </div>
+  </section>
+
+  <section class="py-14 px-6 bg-brand-taupe">
+    <div class="max-w-2xl mx-auto text-center">
+      <h2 class="font-display text-2xl md:text-3xl text-brand-dark mb-4">Hai un appartamento a Milano?</h2>
+      <p class="text-brand-text mb-7">Valutazione gratuita, nessun impegno. Ti diciamo anche quando non conviene.</p>
+      <a href="../affitti-brevi-milano.html?r=proprietario" class="inline-block px-8 py-4 bg-brand-green hover:bg-brand-olive text-white font-semibold rounded-lg transition-colors">
+        Richiedi una valutazione &rarr;
+      </a>
+    </div>
+  </section>
+
+  <footer class="py-10 px-6 border-t border-gray-200">
+    <div class="max-w-4xl mx-auto text-center text-base text-brand-text">
+      <p>&copy; 2025 by NaKaApartments - Naka Solutions srl - P. IVA 14133350968</p>
+      <p class="mt-2">Milano, Italia | <a href="mailto:info@nakapartments.com" class="hover:text-brand-dark">info@nakapartments.com</a></p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+      document.getElementById('menuOverlay').classList.toggle('hidden');
+    }
+  </script>
+</body>
+</html>

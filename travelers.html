@@ -55,6 +55,94 @@
       transform: translateX(0);
     }
   </style>
+  <!-- Dati strutturati: dicono a motori e assistenti chi siamo, dove operiamo
+       e a cosa apparteniamo. Aggiornare qui se cambiano contatti o sede. -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://nakapartments.com/#azienda",
+  "name": "NaKaApartments",
+  "legalName": "Naka Solutions srl",
+  "vatID": "IT14133350968",
+  "url": "https://nakapartments.com/",
+  "logo": "https://nakapartments.com/images/logo.png",
+  "image": "https://nakapartments.com/images/logo.png",
+  "description": "Gestione completa di appartamenti in affitto breve per proprietari a Milano, nell'hinterland milanese e in Sardegna: avviamento, pratiche, pubblicazione sui portali, prezzi dinamici, accoglienza ospiti e adempimenti.",
+  "telephone": "+393383188155",
+  "email": "info@nakapartments.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Via Marche 43",
+    "postalCode": "20045",
+    "addressLocality": "Lainate",
+    "addressRegion": "MI",
+    "addressCountry": "IT"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Milano"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Citta metropolitana di Milano"
+    },
+    {
+      "@type": "City",
+      "name": "Monza"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Sardegna"
+    }
+  ],
+  "knowsLanguage": [
+    "it",
+    "en"
+  ],
+  "founder": {
+    "@type": "Person",
+    "@id": "https://nakapartments.com/about#katia",
+    "name": "Katia",
+    "jobTitle": "Fondatrice",
+    "worksFor": {
+      "@id": "https://nakapartments.com/#azienda"
+    }
+  },
+  "memberOf": {
+    "@type": "Organization",
+    "name": "AIGAB - Associazione Italiana Gestori Affitti Brevi",
+    "url": "https://aigab.it/"
+  },
+  "sameAs": [
+    "https://nakapartments.kross.travel/it",
+    "https://nakasolutions.it/"
+  ],
+  "makesOffer": {
+    "@type": "Offer",
+    "itemOffered": {
+      "@type": "Service",
+      "name": "Property management per affitti brevi",
+      "serviceType": "Gestione locazioni brevi",
+      "provider": {
+        "@id": "https://nakapartments.com/#azienda"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Milano"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Sardegna"
+        }
+      ]
+    }
+  }
+}
+  </script>
+  <link rel="canonical" href="https://nakapartments.com/travelers">
 </head>
 <body class="lang-it font-sans bg-white text-brand-text">
 
@@ -104,6 +192,7 @@
         <span class="it">Chi Siamo</span>
         <span class="en">About</span>
       </a>
+      <a href="blog/index.html" class="block text-lg text-brand-dark hover:text-brand-tan">Blog</a>
       <a href="index.html#contact" class="block text-lg text-brand-dark hover:text-brand-tan">
         <span class="it">Contatti</span>
         <span class="en">Contact</span>
