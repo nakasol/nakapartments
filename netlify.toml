@@ -6,6 +6,19 @@
   # Per aggiungere una foto alla galleria della home basta metterla li'.
   command = "node tools/genera-galleria.js"
 
+# Le OFFERTE ai proprietari.
+# L'offerta vive nell'app (milo.nakapartments.com), ma al proprietario mostriamo
+# l'indirizzo del sito: nakapartments.com/offerta/<codice>.
+# status = 200 vuol dire che la pagina viene SERVITA qui, non che il browser
+# viene spedito altrove: chi la apre non vede mai il nome dell'app.
+# Funziona perche' la pagina dell'offerta e' autosufficiente — niente fogli di
+# stile esterni, niente immagini collegate, niente moduli.
+[[redirects]]
+  from = "/offerta/*"
+  to = "https://milo.nakapartments.com/o/:splat"
+  status = 200
+  force = true
+
 # Redirects for old Wix URLs (SEO preservation)
 [[redirects]]
   from = "/en"
