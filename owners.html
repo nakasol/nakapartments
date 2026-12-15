@@ -9,33 +9,18 @@
   <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">
   <link rel="apple-touch-icon" sizes="192x192" href="images/favicon-192.png">
   <meta name="description" content="Servizi di gestione immobiliare completi per proprietari. Dall'avviamento alla gestione continuativa.">
-  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-56DLEYNNYP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-56DLEYNNYP');
+  </script>
+  <link rel="stylesheet" href="css/tailwind.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            display: ['Playfair Display', 'serif'],
-            sans: ['Montserrat', 'sans-serif'],
-          },
-          colors: {
-            brand: {
-              green: '#b5c662',
-              olive: '#4a5a3d',
-              tan: '#c4a77d',
-              dark: '#1a1a1a',
-              gray: '#f5f5f5',
-              taupe: '#e8e4df',
-              text: '#666666',
-            }
-          }
-        }
-      }
-    }
-  </script>
   <style>
     .lang-it .en, .lang-en .it { display: none; }
     html { scroll-behavior: smooth; }

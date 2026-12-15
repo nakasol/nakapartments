@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Pagina di ringraziamento: non ha senso nei risultati di ricerca
+Disallow: /success.html
+Disallow: /success
+
+Sitemap: https://nakapartments.com/sitemap.xml
